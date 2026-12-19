@@ -1,13 +1,221 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-</head>
-<body>
-    <h1>Welcome to My Website!</h1>
-    <p>My website is successfully running on GitHub Pages.</p>
-</body>
-</html>
+
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Ore Minerals | Minecraft Learning\</title>
+
+```
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+```
+
+\</head>
+
+\<body>
+
+```
+<!-- Floating Particles -->
+<div class="particles">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+</div>
+
+<!-- Cherry Blossom Petals -->
+<div class="petals">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span>
+</div>
+
+<div class="overlay">
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">⛏ ORE MINERALS</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#contents">Contents</a></li>
+            <li><a href="#lessons">Lessons</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">🌸 Interactive Learning Website</span>
+
+            <h1>ORE MINERALS</h1>
+
+            <p>
+                Discover the beauty of ore minerals through an engaging
+                Minecraft-inspired learning adventure.
+            </p>
+
+            <div class="play-box">
+                <a href="#contents" class="play-btn">▶ PLAY</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://i.pinimg.com/1200x/21/09/8e/21098e9b6f215eb6a03fae6d2e6d08e7.jpg"
+                 alt="Minecraft Cherry Blossom World">
+        </div>
+
+    </section>
+
+    <!-- Table of Contents -->
+    <section id="contents" class="contents">
+
+        <h2>TABLE OF CONTENTS</h2>
+
+        <div class="cards">
+
+            <a href="introduction.html" class="card-link">
+                <div class="card">
+                    <h3>1</h3>
+                    <h4>Introduction</h4>
+                    <p>Learn what ore minerals are and why they are important.</p>
+                </div>
+            </a>
+
+            <a href="mining.html" class="card-link">
+                <div class="card">
+                    <h3>2</h3>
+                    <h4>Mining Methods</h4>
+                    <p>Discover open-pit mining, underground mining, and placer mining.</p>
+                </div>
+            </a>
+
+            <a href="processing.html" class="card-link">
+                <div class="card">
+                    <h3>3</h3>
+                    <h4>Ore Processing</h4>
+                    <p>Explore crushing, grinding, and refining techniques.</p>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Lessons -->
+    <section id="lessons" class="features">
+
+        <h2>⛏ Choose Your Lesson</h2>
+
+        <p class="lesson-subtitle">
+            Explore Minecraft knowledge step by step and become a master miner!
+        </p>
+
+        <div class="feature-grid">
+
+            <a href="introduction1.html" class="feature-card-link">
+                <div class="feature-card">
+                    <div class="emoji">📖</div>
+                    <h3>Introduction</h3>
+                    <p>Learn what ore minerals are and why they are important.</p>
+                    <span>Start Learning ➜</span>
+                </div>
+            </a>
+
+            <a href="mining1.html" class="feature-card-link">
+                <div class="feature-card">
+                    <div class="emoji">⛏</div>
+                    <h3>Mining</h3>
+                    <p>Explore caves and learn how minerals are extracted.</p>
+                    <span>Start Mining ➜</span>
+                </div>
+            </a>
+
+            <a href="minerals1.html" class="feature-card-link">
+                <div class="feature-card">
+                    <div class="emoji">💎</div>
+                    <h3>Minerals</h3>
+                    <p>Discover gold, iron, copper, diamond and rare ores.</p>
+                    <span>Explore Ores ➜</span>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz" class="quiz-section">
+
+        <div class="quiz-container">
+
+            <div class="quiz-icon">📝</div>
+
+            <h2>Minecraft Knowledge Challenge</h2>
+
+            <p class="quiz-description">
+                Think you've mastered Minecraft ores and minerals?
+                Test your knowledge about mining, valuable resources,
+                crafting materials, and survival skills.
+            </p>
+
+            <div class="quiz-features">
+
+                <div class="quiz-feature">
+                    <span>⛏</span>
+                    <p>Mining</p>
+                </div>
+
+                <div class="quiz-feature">
+                    <span>💎</span>
+                    <p>Rare Ores</p>
+                </div>
+
+                <div class="quiz-feature">
+                    <span>⚒️</span>
+                    <p>Tools</p>
+                </div>
+
+                <div class="quiz-feature">
+                    <span>🏆</span>
+                    <p>Challenge</p>
+                </div>
+
+            </div>
+
+            <a href="quiz.html" class="quiz-start-btn">
+                Start Quiz →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="features">
+
+        <h2>About</h2>
+
+        <div class="feature-card">
+            <div class="emoji">👨‍🎓</div>
+            <h3>Assignment Team</h3>
+            <p>Student Name: Rangsey, Niza, Khmera</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Ore Minerals | Minecraft Inspired Learning Website</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+\</body>
+\</html>
